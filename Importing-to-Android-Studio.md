@@ -1,1 +1,3 @@
-asd
+1. [https://github.com/mohamad-amin/PersianMaterialDateTimePicker/archive/master.zip](Download the project as a zip file) and extract it on your computer.
+2. In Android Stuido, Open File -> New -> New Module.
+3. In the newly opened window under the **More Modules** click *Import Existing Project* and set the *Source Directory* as the directory that you extracted the downloaded zip and click finish.
