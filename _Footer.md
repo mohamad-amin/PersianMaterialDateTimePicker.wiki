@@ -1,1 +1,1 @@
-asda
+All rights reserved for the owner of the project.
