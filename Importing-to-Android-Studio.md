@@ -4,8 +4,10 @@
 4. Open your **build.gradle** file in the *app* module and add this line to your **dependencies**:
 `compile project(':persianmaterialdatetimepicker')`
 So now your **build.gradle** should look like this:
-`dependencies {
+`
+dependencies {
     ... other dependencies
     compile project(':materialDateTimePicker')
-}`
+}
+`
 5. Sync Gradle with your project and its done! you can now use the library within your project.
