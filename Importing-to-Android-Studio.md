@@ -5,7 +5,7 @@
 ```gradle
 compile project(':persianmaterialdatetimepicker')
 ```
-So now your **build.gradle** should look like this:
+  So now your **build.gradle** should look like this:
 ```gradle
 dependencies {
     ... other dependencies
