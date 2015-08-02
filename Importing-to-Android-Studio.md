@@ -1,4 +1,4 @@
-There are many ways to include the library to your project. I have written down two of them here.
+There are many ways to include the library in your project. I have written down two of them here.
 
 ####Method 1: Using JitPack
 
