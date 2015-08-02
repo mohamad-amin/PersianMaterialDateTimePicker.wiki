@@ -1,4 +1,23 @@
-####Follow these steps to import the library to your project
+There are many ways to include the library to your project. I have written down two of them here.
+
+####Method 1: Using JitPack
+
+Add remote maven URL in the top level `build.gradle` file:
+```gradle
+repositories {
+    maven {
+        url "https://jitpack.io"
+    }
+}
+```
+Then add the library as a dependency:
+```gradle
+dependencies {
+    compile 'com.github.mohamad-amin:PersianMaterialDateTimePicker:452c51fc79'
+}
+```
+*Special Thanks to [Suall1969](https://github.com/Suall1969)*
+####Method 2: Adding Manually
 
 + [Download the project as a zip file](https://github.com/mohamad-amin/PersianMaterialDateTimePicker/archive/master.zip) and extract it on your computer.
 + In Android Studio, Open **File** -> **New** -> **New Module**.
