@@ -1,22 +1,13 @@
 There are many ways to include the library in your project. I have written down two of them here.
 
-####Method 1: Using JitPack
+####Method 1: Using Gradle
 
-Add remote maven URL in the top level `build.gradle` file:
-```gradle
-repositories {
-    maven {
-        url "https://jitpack.io"
-    }
-}
-```
-Then add the library as a dependency:
+Add PersianMaterialDateTimePicker as a dependency to your `build.gradle` file:
 ```gradle
 dependencies {
     compile 'com.github.mohamad-amin:PersianMaterialDateTimePicker:452c51fc79'
 }
 ```
-*Special Thanks to [Suall1969](https://github.com/Suall1969)*
 ####Method 2: Adding Manually
 
 + [Download the project as a zip file](https://github.com/mohamad-amin/PersianMaterialDateTimePicker/archive/master.zip) and extract it on your computer.
