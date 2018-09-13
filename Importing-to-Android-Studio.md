@@ -5,7 +5,7 @@ There are many ways to include the library in your project. I have written down 
 Add PersianMaterialDateTimePicker as a dependency to your `build.gradle` file:
 ```gradle
 dependencies {
-    compile 'com.mohamadamin:persianmaterialdatetimepicker:1.2.1'
+    implementation 'com.mohamadamin:persianmaterialdatetimepicker:1.2.1'
 }
 ```
 ####Method 2: Adding Manually
@@ -15,13 +15,13 @@ dependencies {
 + In the newly opened window under the **More Modules** click **Import Existing Project** and set the **Source Directory** as the directory that you extracted the downloaded zip and click finish.
 + Open your `build.gradle` file in the `app` module and add this line to your `dependencies`: 
 ```gradle 
-compile project(':persianmaterialdatetimepicker') 
+implementation project(':persianmaterialdatetimepicker') 
 ```
 So you're `build.gradle` file will look like this:
 ```gradle
 dependencies {
     // Other dependenices
-    compile project(':persianmaterialdatetimepicker')
+    implementation project(':persianmaterialdatetimepicker')
 }
 ```
 + Sync Gradle with your project and it's done! you can now use the library within your project.
@@ -37,7 +37,7 @@ buildscript {
         mavenCentral()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:1.2.3' // or any other version you have
+        classpath 'com.android.tools.build:gradle:3.1.3'' // or any other version you have
     }
 }
 ```
